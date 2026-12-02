@@ -1,0 +1,16 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Learn React",
+      "priority": "High",
+      "completed": false
+    },
+    {
+      "id": "2",
+      "title": "Learn API",
+      "priority": "Medium",
+      "completed": false
+    }
+  ]
+}
